@@ -33,4 +33,13 @@ Pin your most-used actions to the dashboard. Keep voice controls, favorite tools
 </tr>
 </table>
 
-<p align="center"><sub>Built by <a href="https://veu.lol/">Shade Studios</a></sub></p>
+---
+
+<p align="center">
+  <strong>Shade Studios</strong><br>
+  <sub>Your Discord. Your way.</sub>
+</p>
+
+<p align="center">
+  <a href="https://veu.lol/">Website</a> · <a href="https://github.com/Shade-Studios">GitHub</a>
+</p>
