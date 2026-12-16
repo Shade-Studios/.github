@@ -1,4 +1,4 @@
-<a href="https://veu.lol/"><img src="https://raw.githubusercontent.com/Shade-Studios/.github/main/profile/assets/banner.png" width="100%" alt="Shade Studios — Your Discord. Your way."></a>
+<a href="https://veu.lol/"><img src="https://raw.githubusercontent.com/Shade-Studios/.github/main/profile/assets/banner.png?v=1292365" width="100%" alt="Shade Studios — Your Discord. Your way."></a>
 
 <p align="center">
   <a href="https://veu.lol/"><img src="https://raw.githubusercontent.com/Shade-Studios/.github/main/profile/assets/Website.png" width="130" alt="Website"></a>
